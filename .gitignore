@@ -1,0 +1,6 @@
+data/
+weights/
+checkpoints/
+results/*.npy
+results/.lock*
+__pycache__/

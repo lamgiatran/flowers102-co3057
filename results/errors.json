@@ -1,0 +1,113 @@
+{
+ "model": "lpft_s0",
+ "n_wrong": 715,
+ "n_test": 6149,
+ "classes_perfect": 19,
+ "worst": [
+  [
+   "canterbury bells",
+   0.35,
+   20
+  ],
+  [
+   "columbine",
+   0.48484848484848486,
+   66
+  ],
+  [
+   "petunia",
+   0.6008403361344538,
+   238
+  ],
+  [
+   "camellia",
+   0.6056338028169014,
+   71
+  ],
+  [
+   "siam tulip",
+   0.6190476190476191,
+   21
+  ],
+  [
+   "sword lily",
+   0.6727272727272727,
+   110
+  ],
+  [
+   "mallow",
+   0.6739130434782609,
+   46
+  ],
+  [
+   "primula",
+   0.684931506849315,
+   73
+  ]
+ ],
+ "pairs": [
+  [
+   "petunia",
+   "azalea",
+   14,
+   238
+  ],
+  [
+   "petunia",
+   "morning glory",
+   13,
+   238
+  ],
+  [
+   "petunia",
+   "tree mallow",
+   11,
+   238
+  ],
+  [
+   "petunia",
+   "pink primrose",
+   10,
+   238
+  ],
+  [
+   "cyclamen",
+   "magnolia",
+   10,
+   134
+  ],
+  [
+   "primula",
+   "wallflower",
+   9,
+   73
+  ],
+  [
+   "cyclamen",
+   "lotus lotus",
+   8,
+   134
+  ],
+  [
+   "petunia",
+   "hibiscus",
+   8,
+   238
+  ],
+  [
+   "hibiscus",
+   "tree mallow",
+   7,
+   111
+  ],
+  [
+   "camellia",
+   "mallow",
+   7,
+   71
+  ]
+ ],
+ "wrong_top5": 520,
+ "conf_right": 0.6923438906669617,
+ "conf_wrong": 0.2451017200946808
+}
