@@ -30,9 +30,8 @@ You need Python 3.13, about 5 GB of free disk space and Bash (Git Bash or WSL on
 
 ```bash
 pip install -r requirements.txt
-bash get_data.sh     # download the data and ImageNet weights (about 450 MB)
-bash run_all.sh      # run everything again (about 2 hours on a 4-core CPU with AMX)
-```
+bash get_data.sh     #
+bash run_all.sh      # 
 
 The `--amp` option uses bfloat16. If your CPU has no AMX or AVX512-BF16, remove it from `run_all.sh`.
 
